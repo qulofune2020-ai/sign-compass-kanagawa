@@ -41,3 +41,5 @@
   - {id: 神奈川県大和市_屋外広告物_手続き, 自治体: 神奈川県大和市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.yamato.lg.jp/gyosei/soshik/35/okugaikokokubutsu/23941.html", メモ: "屋外広告物の手続き（大和市）"}
   - {id: 神奈川県大和市_屋外広告物_安全点検, 自治体: 神奈川県大和市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.yamato.lg.jp/gyosei/soshik/35/okugaikokokubutsu/23943.html", メモ: "屋外広告物の安全点検について（大和市）"}
   - {id: 神奈川県大和市_屋外広告物_あらまし, 自治体: 神奈川県大和市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.yamato.lg.jp/material/files/group/54/aramashi.pdf", メモ: "大和市屋外広告物条例のあらまし"}
+  # ---- 横浜市の例規集（2026-12-06 追加。川崎市の例規集 reiki.city.kawasaki.jp はここからは取れなかった：503） ----
+  - {id: 神奈川県横浜市_屋外広告物_条例, 自治体: 神奈川県横浜市, 区分: 屋外広告物, 種別: 条例, 最初の版で読む: true, url: "https://cgi.city.yokohama.lg.jp/somu/reiki/reiki_honbun/g202RG00001704.html", メモ: "横浜市屋外広告物条例（例規集）"}
