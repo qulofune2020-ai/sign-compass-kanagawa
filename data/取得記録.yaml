@@ -309,3 +309,19 @@
     sha256: dbfff1851bcf615ba4ded966f7a99e599b483bc016164ad059d289d1284f2e94
     サイズ: 241906
     形式: html
+  - id: 神奈川県川崎市_屋外広告物_条例
+    url: http://www.reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H346901010077/H346901010077.html
+    状態: 手で保存
+    ファイル: 神奈川県川崎市_屋外広告物_条例.html
+    取得日: 2026-12-06
+    sha256: 1ffed7fb72768bd2587f9847ccf11007db39333584fcccdcec4ede0ed971eac8
+    サイズ: 53516
+    形式: html
+  - id: 神奈川県川崎市_屋外広告物_施行規則
+    url: http://www.reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H347902100080/H347902100080.html
+    状態: 手で保存
+    ファイル: 神奈川県川崎市_屋外広告物_施行規則.html
+    取得日: 2026-12-06
+    sha256: 300a1b70049f4f1e2149ec3d35943d1fa355c4b183c91d8282136bf29d26b8cc
+    サイズ: 165130
+    形式: html
