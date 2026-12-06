@@ -1,0 +1,302 @@
+# npm run 取得 が書く。手で直さない
+取得:
+  - id: 神奈川県_屋外広告物_受付窓口
+    url: https://www.pref.kanagawa.jp/docs/x2n/cnt/f692/p8014.html
+    最終更新: Mon, 02 Feb 2026 01:45:03 GMT
+    状態: 取得済み
+    ファイル: 神奈川県_屋外広告物_受付窓口.html
+    取得日: 2026-12-06
+    sha256: d379fd411fc2c1a1f4387385127cfc0ae5e8d833f8d647c9ecf5e7e5d100cb8d
+    サイズ: 17287
+    形式: html
+  - id: 神奈川県_屋外広告物_ハンドブック
+    url: https://www.pref.kanagawa.jp/documents/23040/r8handbook.pdf
+    最終更新: Wed, 09 Sep 2026 08:14:54 GMT
+    状態: 取得済み
+    ファイル: 神奈川県_屋外広告物_ハンドブック.pdf
+    取得日: 2026-12-06
+    sha256: 6ba1541c886892dbb75241f4d3dea4c2bec9fd363b39cbff4aa5a40f188dee1a
+    サイズ: 3982379
+    形式: pdf
+    ページ数: 128
+  - id: 神奈川県_屋外広告物_QA
+    url: https://www.pref.kanagawa.jp/docs/x2n/cnt/f692/p971749.html
+    最終更新: Wed, 19 Aug 2026 01:15:00 GMT
+    状態: 取得済み
+    ファイル: 神奈川県_屋外広告物_QA.html
+    取得日: 2026-12-06
+    sha256: 9ee527f2715bd933f329aa1a818153ab2a8e23b3ed78e9d66916604d9657f9f9
+    サイズ: 27994
+    形式: html
+  - id: 神奈川県横浜市_屋外広告物_QA
+    url: https://www.city.yokohama.lg.jp/business/bunyabetsu/toshiseibi/koukokubutsu/okugai-qa.html
+    最終更新: Mon, 19 Oct 2026 08:16:09 GMT
+    状態: 取得済み
+    ファイル: 神奈川県横浜市_屋外広告物_QA.html
+    取得日: 2026-12-06
+    sha256: 791e4018d3f318432d13fa413fa48b84b868b889c417932756cead58e45b5d40
+    サイズ: 68487
+    形式: html
+  - id: 神奈川県横浜市_屋外広告物_てびき
+    url: https://www.city.yokohama.lg.jp/business/bunyabetsu/toshiseibi/koukokubutsu/okugaitetsuzuki/okugaitebiki.files/tebiki_butsu_20260401.pdf
+    最終更新: Fri, 03 Apr 2026 04:53:24 GMT
+    状態: 取得済み
+    ファイル: 神奈川県横浜市_屋外広告物_てびき.pdf
+    取得日: 2026-12-06
+    sha256: faa23142328b79ab73f7bed0cababaa85c775e0ce14186a036b4905dc56c4dea
+    サイズ: 2703585
+    形式: pdf
+    ページ数: 27
+  - id: 神奈川県横浜市_屋外広告物_点検
+    url: https://www.city.yokohama.lg.jp/business/bunyabetsu/toshiseibi/koukokubutsu/okugaitetsuzuki/ijikanri_tenken.html
+    最終更新: Mon, 09 Nov 2026 03:01:19 GMT
+    状態: 取得済み
+    ファイル: 神奈川県横浜市_屋外広告物_点検.html
+    取得日: 2026-12-06
+    sha256: 9d12918de1da5cb270ef972094f713ea4b683f6c266c016a86014de57771120d
+    サイズ: 52058
+    形式: html
+  - id: 神奈川県川崎市_屋外広告物_許可申請
+    url: https://www.city.kawasaki.jp/530/page/0000017974.html
+    最終更新: Sat, 05 Dec 2026 15:37:58 GMT
+    状態: 取得済み
+    ファイル: 神奈川県川崎市_屋外広告物_許可申請.html
+    取得日: 2026-12-06
+    sha256: 10f0b15c25eb6ef802ec9ead09abd478cb8f790a2193e763c98bac730ed7f24c
+    サイズ: 61803
+    形式: html
+  - id: 神奈川県川崎市_屋外広告物_条例改正
+    url: https://www.city.kawasaki.jp/530/page/0000186333.html
+    最終更新: Sat, 05 Dec 2026 15:38:36 GMT
+    状態: 取得済み
+    ファイル: 神奈川県川崎市_屋外広告物_条例改正.html
+    取得日: 2026-12-06
+    sha256: 19e56b479cacb2c1a6bc38b946643d0d5ff96f4c98f10e421c08c019a3d54a0a
+    サイズ: 47513
+    形式: html
+  - id: 神奈川県川崎市_屋外広告物_安全点検
+    url: https://www.city.kawasaki.jp/530/page/0000116998.html
+    最終更新: Sat, 05 Dec 2026 15:38:18 GMT
+    状態: 取得済み
+    ファイル: 神奈川県川崎市_屋外広告物_安全点検.html
+    取得日: 2026-12-06
+    sha256: c08e983622d0a822ddc2779a642e6ebde95dc197f8575aea60eac7f3ed7f2702
+    サイズ: 50490
+    形式: html
+  - id: 神奈川県川崎市_屋外広告物_手数料表
+    url: https://www.city.kawasaki.jp/530/page/0000018001.html
+    最終更新: Sat, 05 Dec 2026 15:37:59 GMT
+    状態: 取得済み
+    ファイル: 神奈川県川崎市_屋外広告物_手数料表.html
+    取得日: 2026-12-06
+    sha256: ef2711cc297023e3153ee673b5fe3a1382b3eafe2a3a3d83dec787fe35af1dc2
+    サイズ: 48536
+    形式: html
+  - id: 神奈川県相模原市_屋外広告物_手続き
+    url: https://www.city.sagamihara.kanagawa.jp/shisei/1026823/machitsukuri/kaihatsu/koukoku/1014670/1014681.html
+    最終更新: Sat, 05 Dec 2026 15:13:39 GMT
+    状態: 取得済み
+    ファイル: 神奈川県相模原市_屋外広告物_手続き.html
+    取得日: 2026-12-06
+    sha256: e8cf56c2842f2d086c40ac4621ff86038bc14176e0211043b34d134f9d9c77cb
+    サイズ: 59530
+    形式: html
+  - id: 神奈川県相模原市_屋外広告物_手続き一覧
+    url: https://www.city.sagamihara.kanagawa.jp/_res/projects/default_project/_page_/001/011/831/2023/01.pdf
+    最終更新: Thu, 23 Mar 2023 16:30:46 GMT
+    状態: 取得済み
+    ファイル: 神奈川県相模原市_屋外広告物_手続き一覧.pdf
+    取得日: 2026-12-06
+    sha256: f581c4137caaf8f14f122f2cff79244df4d825485b4f9861716750a1938590a7
+    サイズ: 65165
+    形式: pdf
+    ページ数: 7
+  - id: 神奈川県相模原市_屋外広告物_しおり
+    url: https://www.city.sagamihara.kanagawa.jp/_res/projects/default_project/_page_/001/014/658/2023_siori.pdf
+    最終更新: Thu, 23 Mar 2023 16:30:49 GMT
+    状態: 取得済み
+    ファイル: 神奈川県相模原市_屋外広告物_しおり.pdf
+    取得日: 2026-12-06
+    sha256: 5f6062f5b02ed142754aaab8c5534395ca6b82d727a153a7a81d40430595f6fe
+    サイズ: 1589694
+    形式: pdf
+    ページ数: 9
+  - id: 神奈川県平塚市_屋外広告物_条例
+    url: https://www.city.hiratsuka.kanagawa.jp/machizukuri/page-c_02929.html
+    状態: 取得済み
+    ファイル: 神奈川県平塚市_屋外広告物_条例.html
+    取得日: 2026-12-06
+    sha256: d7bcc3341c014114ad405ce3a869c57835d1ec435fbd8da3aed3395c9f7958c3
+    サイズ: 33394
+    形式: html
+  - id: 神奈川県平塚市_屋外広告物_許可申請
+    url: https://www.city.hiratsuka.kanagawa.jp/machizukuri/page-c_02930.html
+    状態: 取得済み
+    ファイル: 神奈川県平塚市_屋外広告物_許可申請.html
+    取得日: 2026-12-06
+    sha256: 5f9ad3bcb4faee4c264447955290c7931dfae929e25008d5569c2edbf9301164
+    サイズ: 33342
+    形式: html
+  - id: 神奈川県平塚市_屋外広告物_手引き
+    url: https://www.city.hiratsuka.kanagawa.jp/common/200106077.pdf
+    最終更新: Thu, 02 Apr 2026 20:35:41 GMT
+    状態: 取得済み
+    ファイル: 神奈川県平塚市_屋外広告物_手引き.pdf
+    取得日: 2026-12-06
+    sha256: f166f36b287a39db322e5acf984668f7ca495c5084ba212f985b4c9f2ce6c578
+    サイズ: 5009562
+    形式: pdf
+    ページ数: 20
+  - id: 神奈川県横須賀市_屋外広告物_条例
+    url: https://www.city.yokosuka.kanagawa.jp/reiki/reiki_honbun/g204RG00000430.html
+    最終更新: Mon, 19 Oct 2026 17:17:18 GMT
+    状態: 取得済み
+    ファイル: 神奈川県横須賀市_屋外広告物_条例.html
+    取得日: 2026-12-06
+    sha256: 0e01e787a4f8d0f7c16ba1934b501f5a4b547b34a0f2382188fab97abea22832
+    サイズ: 288722
+    形式: html
+  - id: 神奈川県横須賀市_屋外広告物_継続案内
+    url: https://www.city.yokosuka.kanagawa.jp/4821/keikan/koukoku/documents/keizokuoshirase20240222.pdf
+    最終更新: Mon, 23 Mar 2026 06:00:07 GMT
+    状態: 取得済み
+    ファイル: 神奈川県横須賀市_屋外広告物_継続案内.pdf
+    取得日: 2026-12-06
+    sha256: 190b319ea23e437af280e9bc787b0d7f53a5347bf364ee4a3da9da11338ab7c2
+    サイズ: 113664
+    形式: pdf
+    ページ数: 1
+  - id: 神奈川県横須賀市_屋外広告物_ページ
+    url: https://www.city.yokosuka.kanagawa.jp/4821/keikan/koukoku/koukoku42.html
+    最終更新: Wed, 12 Aug 2026 03:00:25 GMT
+    状態: 取得済み
+    ファイル: 神奈川県横須賀市_屋外広告物_ページ.html
+    取得日: 2026-12-06
+    sha256: ebfdc06fea8a69d4685b69152828db60b5c78d5e52609613cebdbd6f2bf1a745
+    サイズ: 26336
+    形式: html
+  - id: 神奈川県藤沢市_屋外広告物_条例
+    url: https://www.city.fujisawa.kanagawa.jp/documents/32594/honnbunn-jourei.pdf
+    最終更新: Thu, 10 Apr 2025 15:30:04 GMT
+    状態: 取得済み
+    ファイル: 神奈川県藤沢市_屋外広告物_条例.pdf
+    取得日: 2026-12-06
+    sha256: 023ed05bb89b2b76754e8e906d2e16d27402ffb40aa00e0e03f10c942b6a6386
+    サイズ: 458998
+    形式: pdf
+    ページ数: 33
+  - id: 神奈川県藤沢市_屋外広告物_施行規則
+    url: https://www.city.fujisawa.kanagawa.jp/documents/32594/honnbunn-sekoukisoku.pdf
+    最終更新: Thu, 10 Apr 2025 15:30:04 GMT
+    状態: 取得済み
+    ファイル: 神奈川県藤沢市_屋外広告物_施行規則.pdf
+    取得日: 2026-12-06
+    sha256: 20e7082583227610ac4e1b0fcf59ffdd3b8e730c443d91a5116326218b504b33
+    サイズ: 370292
+    形式: pdf
+    ページ数: 8
+  - id: 神奈川県藤沢市_屋外広告物_パンフレット
+    url: https://www.city.fujisawa.kanagawa.jp/documents/11878/okugaipanfurettto202507.pdf
+    最終更新: Wed, 16 Jul 2025 09:00:03 GMT
+    状態: 取得済み
+    ファイル: 神奈川県藤沢市_屋外広告物_パンフレット.pdf
+    取得日: 2026-12-06
+    sha256: c77df4f1a72a62d431aa688369e35965b68f8d85f90b99a56c740fd25b38617c
+    サイズ: 1576096
+    形式: pdf
+    ページ数: 12
+  - id: 神奈川県藤沢市_屋外広告物_許可申請
+    url: https://www.city.fujisawa.kanagawa.jp/keikan/machizukuri/kenchiku/kekan/okugai-kyoka.html
+    最終更新: Fri, 11 Sep 2026 09:24:02 GMT
+    状態: 取得済み
+    ファイル: 神奈川県藤沢市_屋外広告物_許可申請.html
+    取得日: 2026-12-06
+    sha256: cede71fad17ba9a6f40f6314a1a3a8e5cd1cd5265f7a507fdad52fd198e483da
+    サイズ: 29173
+    形式: html
+  - id: 神奈川県鎌倉市_屋外広告物_条例
+    url: https://www.city.kamakura.kanagawa.jp/keikan/documents/koukoku-zyourei.pdf
+    最終更新: Fri, 25 Feb 2022 01:00:03 GMT
+    状態: 取得済み
+    ファイル: 神奈川県鎌倉市_屋外広告物_条例.pdf
+    取得日: 2026-12-06
+    sha256: 45835d58dd29b8a3a89453e50b4ff2b3d47f909b1569ef4ffb26ba9e25acddc4
+    サイズ: 408145
+    形式: pdf
+    ページ数: 30
+  - id: 神奈川県鎌倉市_屋外広告物_あらまし
+    url: https://www.city.kamakura.kanagawa.jp/keikan/documents/koukoku_aramashi2.pdf
+    最終更新: Fri, 07 Jun 2024 06:00:06 GMT
+    状態: 取得済み
+    ファイル: 神奈川県鎌倉市_屋外広告物_あらまし.pdf
+    取得日: 2026-12-06
+    sha256: f13870ce7eec715e35c36587ff41f5e8cd0b4466321a1f17534317bed64aeecf
+    サイズ: 2104200
+    形式: pdf
+    ページ数: 20
+  - id: 神奈川県鎌倉市_屋外広告物_ページ
+    url: https://www.city.kamakura.kanagawa.jp/keikan/koukoku02.html
+    最終更新: Mon, 28 Sep 2026 02:23:06 GMT
+    状態: 取得済み
+    ファイル: 神奈川県鎌倉市_屋外広告物_ページ.html
+    取得日: 2026-12-06
+    sha256: a9a10505d10b2e635a0369e8f9199e18a33cf908b1d2f36e1a8bdb17eff42379
+    サイズ: 21388
+    形式: html
+  - id: 神奈川県小田原市_屋外広告物_あらまし
+    url: https://www.city.odawara.kanagawa.jp/global-image/units/578160/1-20240626162819_b667bc3137c816.pdf
+    最終更新: Wed, 26 Jun 2024 07:28:19 GMT
+    状態: 取得済み
+    ファイル: 神奈川県小田原市_屋外広告物_あらまし.pdf
+    取得日: 2026-12-06
+    sha256: af340ce2603cf7a0a5e75a603bd213687113ade2f6f2aad89ec73230eca07ad9
+    サイズ: 4783266
+    形式: pdf
+    ページ数: 44
+  - id: 神奈川県小田原市_屋外広告物_ページ
+    url: https://www.city.odawara.kanagawa.jp/field/c-planning/keikan/koukoku_y.html
+    最終更新: Wed, 02 Dec 2026 05:51:07 GMT
+    状態: 取得済み
+    ファイル: 神奈川県小田原市_屋外広告物_ページ.html
+    取得日: 2026-12-06
+    sha256: 2434dcb7e01e448e021f0c9fa9978f5b08de11448fa7154eb1daa011022dd759
+    サイズ: 118464
+    形式: html
+  - id: 神奈川県茅ヶ崎市_屋外広告物_チェックリスト
+    url: https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/008/278/okugai-checklist.pdf
+    最終更新: Sat, 27 Jul 2024 08:19:14 GMT
+    状態: 取得済み
+    ファイル: 神奈川県茅ヶ崎市_屋外広告物_チェックリスト.pdf
+    取得日: 2026-12-06
+    sha256: 9e169b664b4be25c301efd04c67641a22fa6bec8ceb5451bbd986596bde091f4
+    サイズ: 402992
+    形式: pdf
+    ページ数: 1
+  - id: 神奈川県大和市_屋外広告物_手続き
+    url: https://www.city.yamato.lg.jp/gyosei/soshik/35/okugaikokokubutsu/23941.html
+    最終更新: Wed, 09 Sep 2026 10:20:41 GMT
+    状態: 取得済み
+    ファイル: 神奈川県大和市_屋外広告物_手続き.html
+    取得日: 2026-12-06
+    sha256: d8c725fd5ba5fbcf29e7636e7f2ad4f7fdd7cab998ea698b7939276409438da4
+    サイズ: 55409
+    形式: html
+  - id: 神奈川県大和市_屋外広告物_安全点検
+    url: https://www.city.yamato.lg.jp/gyosei/soshik/35/okugaikokokubutsu/23943.html
+    最終更新: Wed, 09 Sep 2026 10:20:42 GMT
+    状態: 取得済み
+    ファイル: 神奈川県大和市_屋外広告物_安全点検.html
+    取得日: 2026-12-06
+    sha256: affc48ed1e28cbb77f9cfe0abd01d4270a72a7d5018ee540afe48d194d108333
+    サイズ: 49846
+    形式: html
+  - id: 神奈川県大和市_屋外広告物_あらまし
+    url: https://www.city.yamato.lg.jp/material/files/group/54/aramashi.pdf
+    最終更新: Mon, 17 Mar 2025 10:39:25 GMT
+    状態: 取得済み
+    ファイル: 神奈川県大和市_屋外広告物_あらまし.pdf
+    取得日: 2026-12-06
+    sha256: 5a79c4e3f15ca4ed71970d7bbdaf2d882e55fe4065ff23e6b713709de37b02c0
+    サイズ: 1564528
+    形式: pdf
+    ページ数: 12
