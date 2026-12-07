@@ -357,3 +357,27 @@
     sha256: 735d6e75368286e7a2f73d11041f888c76667c3b63bd4a5b9b94689a4a488e31
     サイズ: 37959
     形式: html
+  - id: 神奈川県平塚市_屋外広告物_例規_条例
+    url: https://krg205.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf
+    状態: 手で保存
+    ファイル: 神奈川県平塚市_屋外広告物_例規_条例.html
+    取得日: 2026-12-07
+    sha256: ec242aa2b5755a23e8ffaf5ed80fca5d17131399ab456d950c350ab9acf65047
+    サイズ: 34505
+    形式: html
+  - id: 神奈川県平塚市_屋外広告物_例規_施行規則
+    url: https://krg205.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf
+    状態: 手で保存
+    ファイル: 神奈川県平塚市_屋外広告物_例規_施行規則.html
+    取得日: 2026-12-07
+    sha256: aedf61436c750e8ca9ad6eac032ed38d0fd37f2bf3fbd284622f5bae4ec7f980
+    サイズ: 81272
+    形式: html
+  - id: 神奈川県茅ヶ崎市_手数料条例_別表第1
+    url: https://krg209.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf
+    状態: 手で保存
+    ファイル: 神奈川県茅ヶ崎市_手数料条例_別表第1.html
+    取得日: 2026-12-07
+    sha256: 5efc5f9ef416442e478d81fe8dd25195f213b44eb053cc8b52e9b0c304f5301a
+    サイズ: 2897
+    形式: html
