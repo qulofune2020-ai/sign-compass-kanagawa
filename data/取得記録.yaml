@@ -325,3 +325,19 @@
     sha256: 300a1b70049f4f1e2149ec3d35943d1fa355c4b183c91d8282136bf29d26b8cc
     サイズ: 165130
     形式: html
+  - id: 神奈川県茅ヶ崎市_屋外広告物_条例
+    url: https://krg209.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf
+    状態: 手で保存
+    ファイル: 神奈川県茅ヶ崎市_屋外広告物_条例.html
+    取得日: 2026-12-07
+    sha256: 7deb477bf7adfd5911e248be126537980bbaa11a4c57bf0367d1dda64ac52fee
+    サイズ: 30777
+    形式: html
+  - id: 神奈川県茅ヶ崎市_屋外広告物_施行規則
+    url: https://krg209.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf
+    状態: 手で保存
+    ファイル: 神奈川県茅ヶ崎市_屋外広告物_施行規則.html
+    取得日: 2026-12-07
+    sha256: 15df63a74fd176194985ec98e810295063a1ee33c549d6f0250a833fc077f492
+    サイズ: 45263
+    形式: html
