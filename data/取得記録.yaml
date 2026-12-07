@@ -373,3 +373,11 @@
     sha256: aedf61436c750e8ca9ad6eac032ed38d0fd37f2bf3fbd284622f5bae4ec7f980
     サイズ: 81272
     形式: html
+  - id: 神奈川県茅ヶ崎市_手数料条例_別表第1
+    url: https://krg209.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf
+    状態: 手で保存
+    ファイル: 神奈川県茅ヶ崎市_手数料条例_別表第1.html
+    取得日: 2026-12-07
+    sha256: 5efc5f9ef416442e478d81fe8dd25195f213b44eb053cc8b52e9b0c304f5301a
+    サイズ: 2897
+    形式: html
